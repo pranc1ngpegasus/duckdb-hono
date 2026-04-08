@@ -9,7 +9,7 @@
 		"@biomejs/biome": "1.8.3"
 	},
 	"dependencies": {
-		"@hono/node-server": "1.12.2",
+		"@hono/node-server": "1.19.13",
 		"duckdb-async": "1.0.0",
 		"hono": "4.5.11",
 		"path": "0.12.7",
